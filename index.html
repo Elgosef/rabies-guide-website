@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="title">موسوعة داء الكَلَب (السُّعار)</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom theme and Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* Custom CSS for subtle fade-in animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fadeInUp {
+            animation: fadeInUp 0.7s ease-out forwards;
+            opacity: 0; /* Start invisible */
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e40af',
+                        'secondary-cyan': '#06b6d4',
+                        'dark-bg': '#0f172a',
+                        'card-bg': '#1e293b',
+                        'sub-card-bg': '#152030', /* Slightly lighter dark background for nested elements */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-bg text-gray-100 min-h-screen">
+
+    <header class="sticky top-0 z-50 bg-card-bg shadow-2xl shadow-primary-blue/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 data-key="main_heading" class="text-2xl sm:text-3xl font-black text-secondary-cyan tracking-wider">داء الكَلَب (السُّعار)</h1>
+            <button id="lang-toggle" onclick="switchLanguage()" class="px-4 py-2 bg-primary-blue hover:bg-secondary-cyan text-white font-semibold rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition duration-300 transform">
+                <span data-key="lang_button">English</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12 space-y-10">
+
+        <!-- Section 1: Overview -->
+        <section id="overview" class="bg-card-bg p-6 md:p-8 rounded-xl shadow-2xl border border-primary-blue/40 animate-fadeInUp" style="animation-delay: 0.1s;">
+            <h2 data-key="overview_title" class="text-3xl font-extrabold mb-4 border-b-4 border-secondary-cyan pb-2 text-primary-blue/90">نظرة عامة على داء الكَلَب (Rabies)</h2>
+            <p data-key="overview_p1" class="mb-4 text-gray-300 leading-relaxed"></p>
+            <p data-key="overview_p2" class="text-gray-300 leading-relaxed"></p>
+        </section>
+
+        <!-- Section 2: Incubation Period -->
+        <section id="incubation" class="bg-card-bg p-6 md:p-8 rounded-xl shadow-2xl border border-primary-blue/40 animate-fadeInUp" style="animation-delay: 0.3s;">
+            <h2 data-key="incubation_title" class="text-3xl font-extrabold mb-4 border-b-4 border-secondary-cyan pb-2 text-primary-blue/90">فترة حضانة المرض (Incubation Period)</h2>
+            <p data-key="incubation_p1" class="mb-4 text-gray-300 leading-relaxed"></p>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 pl-4">
+                <li data-key="incubation_li1"></li>
+                <li data-key="incubation_li2"></li>
+                <li data-key="incubation_li3"></li>
+            </ul>
+        </section>
+
+        <!-- Section 3: Stages/Grades of the Disease -->
+        <section id="stages" class="bg-card-bg p-6 md:p-8 rounded-xl shadow-2xl border border-primary-blue/40 animate-fadeInUp" style="animation-delay: 0.5s;">
+            <h2 data-key="stages_title" class="text-3xl font-extrabold mb-6 border-b-4 border-secondary-cyan pb-2 text-primary-blue/90">مراحل تطور داء الكَلَب عند الإنسان</h2>
+
+            <div class="space-y-6">
+                <!-- Stage 1 -->
+                <div class="p-4 bg-sub-card-bg rounded-xl border-l-8 border-secondary-cyan hover:shadow-xl hover:shadow-secondary-cyan/10 transition duration-300 transform hover:scale-[1.01]">
+                    <h3 data-key="stage1_title" class="text-xl font-bold mb-2 text-secondary-cyan">1. المرحلة البادرية (Prodromal Stage)</h3>
+                    <p data-key="stage1_p1" class="text-gray-300 leading-relaxed"></p>
+                </div>
+                <!-- Stage 2 -->
+                <div class="p-4 bg-sub-card-bg rounded-xl border-l-8 border-secondary-cyan hover:shadow-xl hover:shadow-secondary-cyan/10 transition duration-300 transform hover:scale-[1.01]">
+                    <h3 data-key="stage2_title" class="text-xl font-bold mb-2 text-secondary-cyan">2. مرحلة الأعراض العصبية الحادة (Acute Neurologic Period)</h3>
+                    <p data-key="stage2_p1" class="text-gray-300 leading-relaxed"></p>
+                </div>
+                <!-- Stage 3 -->
+                <div class="p-4 bg-sub-card-bg rounded-xl border-l-8 border-secondary-cyan hover:shadow-xl hover:shadow-secondary-cyan/10 transition duration-300 transform hover:scale-[1.01]">
+                    <h3 data-key="stage3_title" class="text-xl font-bold mb-2 text-secondary-cyan">3. الغيبوبة والوفاة (Coma and Death)</h3>
+                    <p data-key="stage3_p1" class="text-gray-300 leading-relaxed"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Types of Rabies -->
+        <section id="types" class="bg-card-bg p-6 md:p-8 rounded-xl shadow-2xl border border-primary-blue/40 animate-fadeInUp" style="animation-delay: 0.7s;">
+            <h2 data-key="types_title" class="text-3xl font-extrabold mb-6 border-b-4 border-secondary-cyan pb-2 text-primary-blue/90">أنواع داء الكَلَب (Forms of Rabies)</h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Type 1: Furious Rabies -->
+                <div class="p-6 bg-sub-card-bg rounded-xl shadow-lg border border-red-500/50 hover:border-red-400 transition duration-300 transform hover:scale-[1.02]">
+                    <h3 data-key="type1_title" class="text-2xl font-bold mb-3 text-red-400">السُّعار الهائج (Furious Rabies)</h3>
+                    <p data-key="type1_p1" class="mb-2 text-gray-300 leading-relaxed"></p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 pl-4 mt-3">
+                        <li data-key="type1_li1"></li>
+                        <li data-key="type1_li2"></li>
+                        <li data-key="type1_li3"></li>
+                    </ul>
+                </div>
+                <!-- Type 2: Paralytic Rabies -->
+                <div class="p-6 bg-sub-card-bg rounded-xl shadow-lg border border-yellow-500/50 hover:border-yellow-400 transition duration-300 transform hover:scale-[1.02]">
+                    <h3 data-key="type2_title" class="text-2xl font-bold mb-3 text-yellow-400">السُّعار الشللي (Paralytic Rabies)</h3>
+                    <p data-key="type2_p1" class="mb-2 text-gray-300 leading-relaxed"></p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 pl-4 mt-3">
+                        <li data-key="type2_li1"></li>
+                        <li data-key="type2_li2"></li>
+                        <li data-key="type2_li3"></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Treatment -->
+        <section id="treatment" class="bg-card-bg p-6 md:p-8 rounded-xl shadow-2xl border border-primary-blue/40 animate-fadeInUp" style="animation-delay: 0.9s;">
+            <h2 data-key="treatment_title" class="text-3xl font-extrabold mb-4 border-b-4 border-secondary-cyan pb-2 text-primary-blue/90">العلاج والوقاية بعد التعرُّض (Post-Exposure Prophylaxis - PEP)</h2>
+            <p data-key="treatment_p1" class="mb-4 text-gray-300 leading-relaxed"></p>
+
+            <div class="space-y-5">
+                <!-- Step 1 -->
+                <div class="p-4 bg-sub-card-bg rounded-lg border-r-8 border-green-500 hover:shadow-lg hover:shadow-green-500/10 transition duration-300">
+                    <h3 data-key="treatment_step1_title" class="text-xl font-bold mb-1 text-green-400">1. العناية بالجرح الفورية</h3>
+                    <p data-key="treatment_step1_p" class="text-gray-300"></p>
+                </div>
+                <!-- Step 2 -->
+                <div class="p-4 bg-sub-card-bg rounded-lg border-r-8 border-green-500 hover:shadow-lg hover:shadow-green-500/10 transition duration-300">
+                    <h3 data-key="treatment_step2_title" class="text-xl font-bold mb-1 text-green-400">2. الغلوبولين المناعي لداء الكَلَب (HRIG)</h3>
+                    <p data-key="treatment_step2_p" class="text-gray-300"></p>
+                </div>
+                <!-- Step 3 -->
+                <div class="p-4 bg-sub-card-bg rounded-lg border-r-8 border-green-500 hover:shadow-lg hover:shadow-green-500/10 transition duration-300">
+                    <h3 data-key="treatment_step3_title" class="text-xl font-bold mb-1 text-green-400">3. لقاح داء الكَلَب</h3>
+                    <p data-key="treatment_step3_p" class="text-gray-300"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Prevention -->
+        <section id="prevention" class="bg-card-bg p-6 md:p-8 rounded-xl shadow-2xl border border-primary-blue/40 animate-fadeInUp" style="animation-delay: 1.1s;">
+            <h2 data-key="prevention_title" class="text-3xl font-extrabold mb-4 border-b-4 border-secondary-cyan pb-2 text-primary-blue/90">الوقاية العامة (General Prevention)</h2>
+            <ul class="list-disc list-inside space-y-3 text-gray-300 pl-4">
+                <li data-key="prevention_li1" class="hover:text-secondary-cyan transition duration-200"></li>
+                <li data-key="prevention_li2" class="hover:text-secondary-cyan transition duration-200"></li>
+                <li data-key="prevention_li3" class="hover:text-secondary-cyan transition duration-200"></li>
+                <li data-key="prevention_li4" class="hover:text-secondary-cyan transition duration-200"></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="mt-12 py-6 bg-card-bg text-center text-gray-400 border-t border-primary-blue/50">
+        <p data-key="footer_note">هذه المعلومات لأغراض تعليمية ولا تغني عن استشارة طبيب.</p>
+    </footer>
+
+    <script>
+        const contentData = {
+            ar: {
+                title: "موسوعة داء الكَلَب (السُّعار)",
+                lang_button: "English",
+                main_heading: "داء الكَلَب (السُّعار)",
+
+                overview_title: "نظرة عامة على داء الكَلَب (Rabies)",
+                overview_p1: "داء الكَلَب (أو السعار) هو مرض فيروسي خطير يصيب الجهاز العصبي المركزي للثدييات، بما في ذلك الإنسان. يُعرف هذا المرض بأنه مميت بنسبة 100% تقريباً بمجرد ظهور الأعراض السريرية. ينتقل الفيروس بشكل رئيسي عن طريق لُعاب الحيوانات المصابة، وعادةً عبر العض أو الخدش.",
+                overview_p2: "الوقاية الفورية بعد التعرض هي المفتاح الوحيد للنجاة من هذا المرض. الفيروس من فصيلة Lyssavirus ويهاجم الخلايا العصبية ويتضاعف فيها، مما يؤدي إلى التهاب دماغي حاد.",
+
+                incubation_title: "فترة حضانة المرض (Incubation Period)",
+                incubation_p1: "فترة الحضانة هي الوقت الذي يمر من لحظة التعرض للفيروس (العضة) حتى ظهور الأعراض الأولى. تتسم هذه الفترة بالمرونة الشديدة، وهي أطول من معظم الأمراض الفيروسية الأخرى، مما يعطي نافذة زمنية للوقاية.",
+                incubation_li1: "المدة النموذجية: تتراوح بين **20 يوماً إلى 90 يوماً**.",
+                incubation_li2: "الحالات القصيرة: قد تكون قصيرة بضعة أيام، وتحدث عادةً إذا كان الجرح قريباً جداً من الجهاز العصبي المركزي (مثل الرأس أو الرقبة) أو إذا كان الجرح شديداً.",
+                incubation_li3: "الحالات الطويلة: قد تصل إلى **سنة أو حتى عدة سنوات** في حالات نادرة جداً، خاصة إذا كان الجرح بعيداً عن الرأس والعمود الفقري.",
+
+                stages_title: "مراحل تطور داء الكَلَب عند الإنسان",
+
+                stage1_title: "1. المرحلة البادرية (Prodromal Stage)",
+                stage1_p1: "تستمر من يومين إلى 10 أيام. تبدأ الأعراض غير المحددة، وقد يشعر المريض بحكة، ووخز، أو ألم غير عادي في موقع العضة السابق (وهو عرض نوعي ومهم). قد تظهر أيضاً أعراض شبيهة بالإنفلونزا مثل الحمى، والصداع، والغثيان، والقيء.",
+
+                stage2_title: "2. مرحلة الأعراض العصبية الحادة (Acute Neurologic Period)",
+                stage2_p1: "تستمر من 2 إلى 7 أيام. تنقسم هذه المرحلة إلى شكلين رئيسيين: السعار الهائج والسعار الشللي، وكلاهما يتميز بفرط نشاط الجهاز العصبي (أو خموله). هنا تظهر العلامات المميزة للمرض، مثل الهلوسة، والقلق، والسلوك العدواني، وصعوبة البلع.",
+
+                stage3_title: "3. الغيبوبة والوفاة (Coma and Death)",
+                stage3_p1: "بعد فترة قصيرة من المرحلة العصبية الحادة، يدخل المريض في غيبوبة بسبب تضرر الدماغ والجهاز العصبي. في غضون أيام قليلة، يحدث الفشل التنفسي والوفاة.",
+
+                types_title: "أنواع داء الكَلَب (Forms of Rabies)",
+
+                type1_title: "السُّعار الهائج (Furious Rabies)",
+                type1_p1: "وهو الشكل الأكثر شيوعاً والأكثر درامية (يمثل حوالي 80% من الحالات). يتميز بفرط نشاط وتوتر شديدين في الجهاز العصبي.",
+                type1_li1: "الخوف من الماء (Hydrophobia): وهو عرض شبه مميز، حيث يؤدي محاولة الشرب إلى تشنجات مؤلمة في الحنجرة والبلعوم.",
+                type1_li2: "السلوك العدواني: الهياج، القلق، والهلوسة، مع زيادة في إفراز اللعاب.",
+                type1_li3: "الخوف من الهواء (Aerophobia): رد فعل تشنجي عند التعرض لتيارات الهواء.",
+
+                type2_title: "السُّعار الشللي (Paralytic Rabies)",
+                type2_p1: "يمثل حوالي 20% من الحالات. أقل درامية وأصعب في التشخيص، حيث يتطور المرض ببطء أكبر، ويغلب عليه الشلل التدريجي.",
+                type2_li1: "الشلل: يبدأ الشلل في العضو المصاب وينتشر تدريجياً ليشمل باقي الجسم.",
+                type2_li2: "الخمول: يتميز بالخمول والارتباك بدلاً من الهياج، مع غياب الخوف من الماء عادة.",
+                type2_li3: "الفشل التنفسي: يؤدي في النهاية إلى الوفاة بسبب شلل عضلات التنفس.",
+
+                treatment_title: "العلاج والوقاية بعد التعرُّض (Post-Exposure Prophylaxis - PEP)",
+                treatment_p1: "بمجرد ظهور الأعراض، لا يوجد علاج فعال لداء الكَلَب (باستثناء بروتوكول ميلووكي النادر جداً وغير المضمون). الوقاية هي العلاج الوحيد وتُعطى فوراً بعد التعرض للفيروس.",
+
+                treatment_step1_title: "1. العناية بالجرح الفورية",
+                treatment_step1_p: "غسل الجرح على الفور لمدة 15 دقيقة بالماء والصابون، أو المنظفات، أو المواد المطهرة مثل بوفيدون اليود. هذه الخطوة حاسمة لتقليل عدد جزيئات الفيروس في الجرح.",
+
+                treatment_step2_title: "2. الغلوبولين المناعي لداء الكَلَب (HRIG)",
+                treatment_step2_p: "يُعطى هذا الحقن المناعي في موقع الجرح وحوله لتوفير حماية فورية وسلبية، أي توفير أجسام مضادة جاهزة لمكافحة الفيروس قبل أن يتمكن الجسم من إنتاج أجسام مضادة خاصة به.",
+
+                treatment_step3_title: "3. لقاح داء الكَلَب",
+                treatment_step3_p: "يُعطى في سلسلة من 4 جرعات على مدار 14 يوماً (في الأيام 0، 3، 7، 14). يعمل اللقاح على تحفيز جهاز المناعة لإنتاج أجسام مضادة نشطة طويلة الأمد.",
+
+                prevention_title: "الوقاية العامة (General Prevention)",
+                prevention_li1: "تطعيم الحيوانات الأليفة: تطعيم الكلاب والقطط والحيوانات الأخرى بانتظام هو أهم خطوة للسيطرة على المرض.",
+                prevention_li2: "تجنب الاتصال بالحيوانات البرية: خاصة الخفافيش، الثعالب، الراكون، والظربان. لا تقترب من الحيوانات التي تبدو مريضة أو تتصرف بغرابة.",
+                prevention_li3: "الوقاية قبل التعرض: إعطاء اللقاح للأشخاص المعرضين لخطر كبير (مثل الأطباء البيطريين، ومستكشفي الكهوف).",
+                prevention_li4: "الإبلاغ عن العضات: الإبلاغ الفوري عن أي عضة أو خدش من حيوان غير مألوف أو مشتبه به للسلطات الصحية والبدء في بروتوكول PEP.",
+
+                footer_note: "هذه المعلومات لأغراض تعليمية ولا تغني عن استشارة طبيب.",
+            },
+            en: {
+                title: "Rabies (Hydrophobia) Comprehensive Guide",
+                lang_button: "العربية",
+                main_heading: "Rabies (Hydrophobia)",
+
+                overview_title: "Overview of Rabies",
+                overview_p1: "Rabies, or 'Hydrophobia', is a severe viral disease that attacks the central nervous system (CNS) in mammals, including humans. It is known to be almost **100% fatal** once clinical symptoms appear. The virus is primarily transmitted through the saliva of infected animals, typically via a bite or scratch.",
+                overview_p2: "Immediate post-exposure prophylaxis (PEP) is the only key to survival. The virus, a Lyssavirus, targets and replicates within nerve cells, leading to acute encephalitis (brain inflammation).",
+
+                incubation_title: "Incubation Period",
+                incubation_p1: "The incubation period is the time from viral exposure (the bite) until the first symptoms appear. This period is extremely variable and longer than most viral diseases, which provides a critical window for prevention.",
+                incubation_li1: "Typical Duration: Ranges from **20 days to 90 days**.",
+                incubation_li2: "Shorter Cases: Can be as short as a few days, usually if the wound is very close to the CNS (like the head or neck) or if the wound is severe.",
+                incubation_li3: "Longer Cases: Rarely, it may extend up to a **year or even several years**, especially if the injury was far from the brain and spinal cord.",
+
+                stages_title: "Stages of Rabies Progression in Humans",
+
+                stage1_title: "1. Prodromal Stage",
+                stage1_p1: "Lasts 2 to 10 days. Non-specific symptoms begin, and the patient may feel unusual itching, tingling, or pain at the previous bite site (a specific and important symptom). Flu-like symptoms such as fever, headache, nausea, and vomiting may also appear.",
+
+                stage2_title: "2. Acute Neurologic Period",
+                stage2_p1: "Lasts 2 to 7 days. This stage divides into two main forms: Furious and Paralytic Rabies, both characterized by hyperactivity (or hypoactivity) of the nervous system. Distinctive signs of the disease appear here, such as hallucinations, anxiety, aggressive behavior, and difficulty swallowing.",
+
+                stage3_title: "3. Coma and Death",
+                stage3_p1: "Shortly after the acute neurologic phase, the patient falls into a coma due to severe damage to the brain and nervous system. Within a few days, respiratory failure occurs, leading to death.",
+
+                types_title: "Types of Rabies (Forms of Rabies)",
+
+                type1_title: "Furious Rabies",
+                type1_p1: "This is the most common and dramatic form (accounting for about 80% of cases). It is characterized by severe hyperactivity and excitability in the nervous system.",
+                type1_li1: "Fear of Water (Hydrophobia): A near-pathognomonic symptom where attempting to drink triggers painful spasms in the larynx and pharynx.",
+                type1_li2: "Aggressive Behavior: Agitation, anxiety, and hallucinations, often accompanied by increased saliva secretion.",
+                type1_li3: "Fear of Air (Aerophobia): Spasmodic reaction upon exposure to air currents.",
+
+                type2_title: "Paralytic Rabies",
+                type2_p1: "Accounts for about 20% of cases. It is less dramatic and harder to diagnose, as the disease progresses more slowly, dominated by progressive paralysis.",
+                type2_li1: "Paralysis: Paralysis starts in the bitten limb and gradually spreads to include the rest of the body.",
+                type2_li2: "Lethargy: Characterized by lethargy and confusion instead of agitation, with the absence of hydrophobia usually.",
+                type2_li3: "Respiratory Failure: Eventually leads to death due to paralysis of the respiratory muscles.",
+
+                treatment_title: "Treatment and Post-Exposure Prophylaxis (PEP)",
+                treatment_p1: "Once symptoms appear, there is no effective cure for Rabies (except for the very rare and unproven Milwaukee protocol). Prevention is the only treatment and must be administered immediately after exposure to the virus.",
+
+                treatment_step1_title: "1. Immediate Wound Care",
+                treatment_step1_p: "Wash the wound immediately for 15 minutes with soap and water, detergents, or antiseptic agents such as povidone-iodine. This step is crucial for reducing the viral load in the wound.",
+
+                treatment_step2_title: "2. Human Rabies Immune Globulin (HRIG)",
+                treatment_step2_p: "This immune injection is administered in and around the wound site to provide immediate, passive protection, i.e., ready-made antibodies to fight the virus before the body can produce its own.",
+
+                treatment_step3_title: "3. Rabies Vaccine",
+                treatment_step3_p: "Administered in a series of 4 doses over 14 days (on days 0, 3, 7, and 14). The vaccine stimulates the immune system to produce active, long-lasting antibodies.",
+
+                prevention_title: "General Prevention",
+                prevention_li1: "Vaccinate Pets: Regular vaccination of dogs, cats, and other pets is the most crucial step in disease control.",
+                prevention_li2: "Avoid Contact with Wild Animals: Especially bats, foxes, raccoons, and skunks. Do not approach animals that appear sick or behave unusually.",
+                prevention_li3: "Pre-Exposure Prophylaxis: Administering the vaccine to high-risk individuals (e.g., veterinarians, cave explorers).",
+                prevention_li4: "Report Bites: Immediately report any bite or scratch from an unfamiliar or suspected animal to health authorities and start the PEP protocol.",
+
+                footer_note: "This information is for educational purposes only and is not a substitute for medical consultation.",
+            }
+        };
+
+        let currentLang = 'ar';
+
+        function applyContent(lang) {
+            const data = contentData[lang];
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (data[key]) {
+                    el.textContent = data[key];
+                }
+            });
+            document.querySelector('html').lang = lang;
+            document.title = data.title;
+
+            // Handle text direction for RTL/LTR
+            const body = document.querySelector('body');
+            if (lang === 'ar') {
+                body.style.direction = 'rtl';
+                // Adjust list padding for RTL
+                document.querySelectorAll('.list-disc').forEach(ul => {
+                    ul.style.paddingRight = '1.5rem';
+                    ul.style.paddingLeft = '0';
+                });
+            } else {
+                body.style.direction = 'ltr';
+                // Adjust list padding for LTR
+                document.querySelectorAll('.list-disc').forEach(ul => {
+                    ul.style.paddingLeft = '1.5rem';
+                    ul.style.paddingRight = '0';
+                });
+            }
+        }
+
+        function switchLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            applyContent(currentLang);
+        }
+
+        // Initial load and applying animations
+        window.onload = () => {
+            applyContent(currentLang);
+            // Apply animation classes with staggered delays
+            document.querySelectorAll('.animate-fadeInUp').forEach((el, index) => {
+                el.style.animationDelay = `${(index * 0.2) + 0.1}s`;
+                el.style.opacity = 1; // Animation takes over from here
+            });
+        };
+    </script>
+</body>
+</html>
